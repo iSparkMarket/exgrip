@@ -1,0 +1,5 @@
+{
+  "name": "Exgrip Product Assistant",
+  "description": "An AI assistant for generating Exgrip product item codes based on user requests.",
+  "requestFramePermissions": []
+}
